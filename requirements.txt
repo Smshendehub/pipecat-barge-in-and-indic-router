@@ -1,0 +1,2 @@
+pipecat-ai>=0.0.50
+loguru>=0.7.0
